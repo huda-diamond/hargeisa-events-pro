@@ -77,14 +77,14 @@ const venues = [
     imageUrl: "https://images.unsplash.com/photo-1505236858219-8359eb29e329?w=800&q=80"
   },
   {
-    name: "Guryasamo Hall",
+    name: "moole venue",
     type: "hall",
     address: "Masallaha Area, Hargeisa",
     capacity: 500,
     pricePerDay: 1200,
     amenities: ["Luxury Interior", "Bride's Room", "Catering Space", "Sound Isolation", "Ample Parking"],
     images: [
-      "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
+      "",
       "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800&q=80",
       "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&q=80"
     ],
